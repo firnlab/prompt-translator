@@ -1,19 +1,19 @@
 {
- "checked": "2026-11-01",
+ "checked": "2026-12-01",
  "tools": [
   {
    "id": "rea",
    "repo": "morluto/rea",
-   "tag": "rea-agents-6.8.0",
+   "tag": "rea-agents-7.0.0",
    "licence_file": "LICENSE",
    "licence_head": "MIT License Copyright (c) 2026 morluto Permission is hereby granted, free of charge, to any person obtaining a copy of t",
    "licence_ok": true,
    "files": [
     {
-     "file": "rea-rea-agents-6.8.0.tar.gz",
-     "sha256": "3cdf86c09b7236aa6a6cd0c155758615ff9fb434f9da7c2b24e9ef2e8aa3e58d",
-     "bytes": 19443882,
-     "from": "https://api.github.com/repos/morluto/rea/tarball/rea-agents-6.8.0"
+     "file": "rea-rea-agents-7.0.0.tar.gz",
+     "sha256": "415e837f9c4168d50cbef4186e3aa6afd4d14efb71328d36e7b5aff86bbd3775",
+     "bytes": 32233280,
+     "from": "https://api.github.com/repos/morluto/rea/tarball/rea-agents-7.0.0"
     }
    ]
   },
@@ -58,48 +58,48 @@
   {
    "id": "jadx",
    "repo": "skylot/jadx",
-   "tag": "v1.5.6",
+   "tag": "v1.5.7",
    "licence_file": "LICENSE",
    "licence_head": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND",
    "licence_ok": true,
    "files": [
     {
-     "file": "jadx-v1.5.6.tar.gz",
-     "sha256": "9afc3d43fc753ec9f16d6cdf582acce647e7d755460f8922190e3b817efd9a47",
-     "bytes": 2197597,
-     "from": "https://api.github.com/repos/skylot/jadx/tarball/v1.5.6"
+     "file": "jadx-v1.5.7.tar.gz",
+     "sha256": "149e2e2b8778efe733d794f8aec9db1f1845b85fd67f59de86ad0dbc1ff160e1",
+     "bytes": 2407885,
+     "from": "https://api.github.com/repos/skylot/jadx/tarball/v1.5.7"
     }
    ]
   },
   {
    "id": "frida",
    "repo": "frida/frida",
-   "tag": "17.25.0",
+   "tag": "17.30.0",
    "licence_file": "COPYING",
    "licence_head": "wxWindows Library Licence, Version 3.1 ====================================== Copyright (c) 1998-2005 Julian Smart, Robe",
    "licence_ok": true,
    "files": [
     {
-     "file": "frida-17.25.0.tar.gz",
-     "sha256": "e08d99b54ebe22822afb1ff003291f499a571f673ace035f8e7de7a0380b21c4",
-     "bytes": 31999,
-     "from": "https://api.github.com/repos/frida/frida/tarball/17.25.0"
+     "file": "frida-17.30.0.tar.gz",
+     "sha256": "ccd19798e95b8ea44eb1e0f38e94555ca82461fc87dedda8f99e40f1390e6276",
+     "bytes": 30899,
+     "from": "https://api.github.com/repos/frida/frida/tarball/17.30.0"
     }
    ]
   },
   {
    "id": "promptfoo",
    "repo": "promptfoo/promptfoo",
-   "tag": "0.125.1",
+   "tag": "code-scan-action-0.2.3",
    "licence_file": "LICENSE",
    "licence_head": "Copyright (c) Promptfoo 2025 Permission is hereby granted, free of charge, to any person obtaining a copy of this softwa",
    "licence_ok": true,
    "files": [
     {
-     "file": "promptfoo-0.125.1.tar.gz",
-     "sha256": "38c6c5460b7c9f514c6a26c21fb23a906134b6d70548b5291cf46f560ad34de4",
-     "bytes": 183670345,
-     "from": "https://api.github.com/repos/promptfoo/promptfoo/tarball/0.125.1"
+     "file": "promptfoo-code-scan-action-0.2.3.tar.gz",
+     "sha256": "063ee599b89a46937415bc66e2b584489504cb1a0b8bceb3314b9b3bb4e32019",
+     "bytes": 183933654,
+     "from": "https://api.github.com/repos/promptfoo/promptfoo/tarball/code-scan-action-0.2.3"
     }
    ]
   },
@@ -161,8 +161,8 @@
    "files": [
     {
      "file": "claude-code-action-v1.tar.gz",
-     "sha256": "7e1224d788a1bb4099f8391d504d01ae4823d90bd0a08f9cda1fc49c9e554f72",
-     "bytes": 364587,
+     "sha256": "f4ab4a3b7463532142558e3b46d0c4e4278bff2f0fdd35999a7b5fc4cbf79eba",
+     "bytes": 451100,
      "from": "https://api.github.com/repos/anthropics/claude-code-action/tarball/v1"
     }
    ]
@@ -170,48 +170,48 @@
   {
    "id": "mcp-servers",
    "repo": "modelcontextprotocol/servers",
-   "tag": "v2.2.0",
+   "tag": "v2.6.0",
    "licence_file": "LICENSE",
    "licence_head": "The MCP project is undergoing a licensing transition from the MIT License to the Apache License, Version 2.0 (\"Apache-2.",
    "licence_ok": true,
    "files": [
     {
-     "file": "mcp-servers-v2.2.0.tar.gz",
-     "sha256": "87957330e11f74f96ffc41e3c61b04f37599e0a0370820289a9268481bce3a8c",
-     "bytes": 1215144,
-     "from": "https://api.github.com/repos/modelcontextprotocol/servers/tarball/v2.2.0"
+     "file": "mcp-servers-v2.6.0.tar.gz",
+     "sha256": "693504bf42996f933b78c536bab13162fa15cb44069edd56ebad511280b22c0c",
+     "bytes": 1669729,
+     "from": "https://api.github.com/repos/modelcontextprotocol/servers/tarball/v2.6.0"
     }
    ]
   },
   {
    "id": "playwright-mcp",
    "repo": "microsoft/playwright-mcp",
-   "tag": "v0.0.84",
+   "tag": "v0.0.86",
    "licence_file": "LICENSE",
    "licence_head": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND",
    "licence_ok": true,
    "files": [
     {
-     "file": "playwright-mcp-v0.0.84.tar.gz",
-     "sha256": "ae9b4cc3f0f4cfe301096acce02ec1b2e0cd27f5a726307154e5e39566720113",
-     "bytes": 78759,
-     "from": "https://api.github.com/repos/microsoft/playwright-mcp/tarball/v0.0.84"
+     "file": "playwright-mcp-v0.0.86.tar.gz",
+     "sha256": "2beab6afff7cf207f344cf6f54a367e099f635337dada55cbf35d1af43ada84c",
+     "bytes": 70619,
+     "from": "https://api.github.com/repos/microsoft/playwright-mcp/tarball/v0.0.86"
     }
    ]
   },
   {
    "id": "activepieces",
    "repo": "activepieces/activepieces",
-   "tag": "0.92.3-hotfix.2",
+   "tag": "0.94.0",
    "licence_file": "LICENSE",
    "licence_head": "Copyright (c) 2020-2024 Activepieces Inc. Portions of this software are licensed as follows: * All content that resides ",
    "licence_ok": true,
    "files": [
     {
-     "file": "activepieces-0.92.3-hotfix.2.tar.gz",
-     "sha256": "85a83c5401ff422fb9116d9507b1cca0920f8ffcb3c33f2bc208d564dd4a721f",
-     "bytes": 76424559,
-     "from": "https://api.github.com/repos/activepieces/activepieces/tarball/0.92.3-hotfix.2"
+     "file": "activepieces-0.94.0.tar.gz",
+     "sha256": "ef6c33708cc27180c290fddb1d37721f037e1ff1296def0107bfdaf36712e22b",
+     "bytes": 90497670,
+     "from": "https://api.github.com/repos/activepieces/activepieces/tarball/0.94.0"
     }
    ]
   },
@@ -234,16 +234,16 @@
   {
    "id": "whisper-cpp",
    "repo": "ggml-org/whisper.cpp",
-   "tag": "v1.9.5",
+   "tag": "v1.9.6",
    "licence_file": "LICENSE",
    "licence_head": "MIT License Copyright (c) 2023-2026 The ggml authors Permission is hereby granted, free of charge, to any person obtaini",
    "licence_ok": true,
    "files": [
     {
-     "file": "whisper-cpp-v1.9.5.tar.gz",
-     "sha256": "469e96407d4a5f5a72288160f3b5bf0ec69f218b09d68cee2d552a27b525a469",
-     "bytes": 9628078,
-     "from": "https://api.github.com/repos/ggml-org/whisper.cpp/tarball/v1.9.5"
+     "file": "whisper-cpp-v1.9.6.tar.gz",
+     "sha256": "2b352da87690f96d7e8bc025350b3e7b170a2ac1891922d38ba09cacd56449b5",
+     "bytes": 10065702,
+     "from": "https://api.github.com/repos/ggml-org/whisper.cpp/tarball/v1.9.6"
     }
    ]
   },
@@ -266,96 +266,96 @@
   {
    "id": "ollama",
    "repo": "ollama/ollama",
-   "tag": "v0.40.13",
+   "tag": "v0.40.19",
    "licence_file": "LICENSE",
    "licence_head": "MIT License Copyright (c) Ollama Permission is hereby granted, free of charge, to any person obtaining a copy of this so",
    "licence_ok": true,
    "files": [
     {
-     "file": "ollama-v0.40.13.tar.gz",
-     "sha256": "13628e7475d586a2fb898ba72b1e1cd24341a28d197c8b16fb29a52a8dbc6a9f",
-     "bytes": 26949220,
-     "from": "https://api.github.com/repos/ollama/ollama/tarball/v0.40.13"
+     "file": "ollama-v0.40.19.tar.gz",
+     "sha256": "732566e0cd60827eaa4afa606371aa43ce18de794d509a74e15bed8fe6fa9cce",
+     "bytes": 27364866,
+     "from": "https://api.github.com/repos/ollama/ollama/tarball/v0.40.19"
     }
    ]
   },
   {
    "id": "capacitor",
    "repo": "ionic-team/capacitor",
-   "tag": "7.6.10",
+   "tag": "9.0.0",
    "licence_file": "LICENSE",
    "licence_head": "MIT License Copyright (c) 2017-present Drifty Co. Permission is hereby granted, free of charge, to any person obtaining ",
    "licence_ok": true,
    "files": [
     {
-     "file": "capacitor-7.6.10.tar.gz",
-     "sha256": "bfd276047bc499305c88c1eb3d019ac3e329b582ec7b92c2e5dcfabaafe69d52",
-     "bytes": 1038136,
-     "from": "https://api.github.com/repos/ionic-team/capacitor/tarball/7.6.10"
+     "file": "capacitor-9.0.0.tar.gz",
+     "sha256": "e4f7e0836c5908b2ddda49a69f731bfb3b5fb923ddc0151e605509e642a711ae",
+     "bytes": 1199460,
+     "from": "https://api.github.com/repos/ionic-team/capacitor/tarball/9.0.0"
     }
    ]
   },
   {
    "id": "expo",
    "repo": "expo/expo",
-   "tag": "expo-template-tabs@58.0.31",
+   "tag": "expo-template-tabs@58.0.36",
    "licence_file": "LICENSE",
    "licence_head": "The MIT License (MIT) Copyright (c) 2015-present 650 Industries, Inc. (aka Expo) Permission is hereby granted, free of c",
    "licence_ok": true,
    "files": [
     {
-     "file": "expo-expo-template-tabs@58.0.31.tar.gz",
-     "sha256": "c180f9fafa102021e9dc6e023c083dd063a9a42585625553b67dc2148130fca0",
-     "bytes": 172199167,
-     "from": "https://api.github.com/repos/expo/expo/tarball/expo-template-tabs@58.0.31"
+     "file": "expo-expo-template-tabs@58.0.36.tar.gz",
+     "sha256": "34eacaa9c8f742b00b68b8d4c76dbc986c80640f2ef9f25596e3a31e97810270",
+     "bytes": 173896335,
+     "from": "https://api.github.com/repos/expo/expo/tarball/expo-template-tabs@58.0.36"
     }
    ]
   },
   {
    "id": "vite",
    "repo": "vitejs/vite",
-   "tag": "create-vite@9.3.3",
+   "tag": "v8.4.0",
    "licence_file": "LICENSE",
    "licence_head": "MIT License Copyright (c) 2019-present, VoidZero Inc. and Vite contributors Permission is hereby granted, free of charge",
    "licence_ok": true,
    "files": [
     {
-     "file": "vite-create-vite@9.3.3.tar.gz",
-     "sha256": "d783cdf8da728676b88296a79f2556456a47b9a2193d9d49f86c9e0024e384a2",
-     "bytes": 12987404,
-     "from": "https://api.github.com/repos/vitejs/vite/tarball/create-vite@9.3.3"
+     "file": "vite-v8.4.0.tar.gz",
+     "sha256": "fc265a73f9d77555ea6a9993dceb6661ac4a95c7c069632b0bd54965efd64efc",
+     "bytes": 13061719,
+     "from": "https://api.github.com/repos/vitejs/vite/tarball/v8.4.0"
     }
    ]
   },
   {
    "id": "wrangler",
    "repo": "cloudflare/workers-sdk",
-   "tag": "@cloudflare/pages-shared@0.13.205",
+   "tag": "@cloudflare/autoconfig@0.14.0",
    "licence_file": "LICENSE-MIT",
    "licence_head": "Copyright (c) 2020 Cloudflare, Inc. <[email]> Permission is hereby granted, free of charge, to any person obtaining a co",
    "licence_ok": true,
    "files": [
     {
-     "file": "wrangler-@cloudflare_pages-shared@0.13.205.tar.gz",
-     "sha256": "f87096af3cdebd94f7858b27bb64dcb8d603440030e00d6436edf6feaf5719ca",
-     "bytes": 10071779,
-     "from": "https://api.github.com/repos/cloudflare/workers-sdk/tarball/@cloudflare/pages-shared@0.13.205"
+     "file": "wrangler-@cloudflare_autoconfig@0.14.0.tar.gz",
+     "sha256": "7eaf77202968bae33d1753a39f719fedcd52250d8e2a6ea591a50e86484dc964",
+     "bytes": 10542472,
+     "from": "https://api.github.com/repos/cloudflare/workers-sdk/tarball/@cloudflare/autoconfig@0.14.0"
     }
    ]
   },
   {
    "id": "chartjs",
    "repo": "chartjs/Chart.js",
-   "tag": "v4.6.1",
+   "tag": "v4.6.2",
    "licence_file": "LICENSE.md",
    "licence_head": "The MIT License (MIT) Copyright (c) 2014-2024 Chart.js Contributors Permission is hereby granted, free of charge, to any",
    "licence_ok": true,
    "files": [
     {
-     "file": "chartjs-v4.6.1.tar.gz",
-     "sha256": "e4d52a444681a68f96e40f864f6e2c39d57ce8cf3fd3e5c9a41121b69bd0f38f",
-     "bytes": 12628001,
-     "from": "https://api.github.com/repos/chartjs/Chart.js/tarball/v4.6.1"
+     "file": "chartjs-v4.6.2.tar.gz",
+     "sha256": "0aabd718f9dd284843dd15e3a7a826db3decf5a581e530b6eb946335f4bf3c3d",
+     "bytes": 12688876,
+     "from": "https://api.github.com/repos/chartjs/Chart.js/tarball/v4.6.2"
     }
    ]
   }
