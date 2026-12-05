@@ -21,9 +21,16 @@ ARCH = """([home, extra]) => { const p = curP(); const ui = /page|artifact|web a
   p.arch.options = [{id: 'o1', name: 'Page', kind: 'workflow', summary: '', scores: {}, pros: [], cons: []}]; p.arch.chosen = 'o1'; p.arch.recommended = 'o1';
   p.tool.home = {where: home, parts: ui ? 'the result on a page' : /scheduled|task/.test(home) ? 'a weekly mail' : 'the result', why: ''}; Object.assign(p, extra || {}); touch(p); render(); }"""
 
+# cause 119: the kit options follow the 20-day price clock (KIT_CHECKED), so this suite went red 20 days after the last price check
+# with no code change. The page clock now starts 2 days after KIT_CHECKED, wherever the calendar is; section 9 checks the clock itself.
+import datetime as _dt
+_KIT = re.search(r'const KIT_CHECKED = "(\d{4}-\d{2}-\d{2})"', (pathlib.Path(__file__).resolve().parent.parent / "src" / "v160_kits.js").read_text()).group(1)
+_T0 = _dt.datetime.fromisoformat(_KIT + "T10:00:00") + _dt.timedelta(days=2)
+
 with sync_playwright() as pw:
     b = pw.chromium.launch()
-    ctx = new_ctx(b); pg = open_page(ctx); pg.wait_for_timeout(300)
+    ctx = new_ctx(b); ctx.clock.install(time=_T0); pg = open_page(ctx); pg.wait_for_timeout(300)
+    check("the page clock runs 2 days after the kit price check (" + _KIT + "), not on today's date", ev(pg, "factAge(KIT_CHECKED)") == 2, ev(pg, "factAge(KIT_CHECKED)"))
     print("1 when the kit applies")
     ev(pg, "(() => { newProject('Idea board', {raw: 'A board where I keep and score my ideas'}); UI.home = false; render(); })()")
     check("no design yet → no kit, no storage question", ev(pg, "!kitApplies(curP()) && !queueOf(curP()).some(x => x.kind === 'kit-storage')"))
@@ -312,6 +319,17 @@ with sync_playwright() as pw:
         check(f"[{lang}] the question and options read in the language", ev(pg, "t('kit.q.storage')") != ev(pg, "STR['kit.q.storage'][0]") and ev(pg, "t('kit.o.db')") != ev(pg, "STR['kit.o.db'][0]"))
     ev(pg, "ACTIONS['set-lang']({dataset: {l: 'en'}})")
     check("no raw keys on screen", not re.search(r"\bkit\.[a-z.]+\b", ev(pg, "document.body.innerText")))
+
+    print("9 the 20-day price clock (cause 119)")
+    pg.clock.fast_forward(18 * 86400000)   # 2 + 18 = 20 days after the price check: still inside the budget
+    ev(pg, "(() => { newProject('Price radar 2', {raw: 'Every morning check three shop pages for price drops and tell me'}); UI.home = false; render(); })()")
+    ev(pg, ARCH, ["scheduled task", {"raw": "Every morning check three shop pages for price drops and tell me", "northStar": {"problem": "", "goal": "Tell me about price drops every morning", "success": "", "users": "me", "constraints": "", "now": ""}}])
+    ENG = "(() => { const x = queueOf(curP()).find(x => x.kind === 'kit-engine'); const os = x ? qOptions(curP(), x) : []; return {n: os.length, star: os.some(o => o.star), past: os.some(o => o.factPast)}; })()"
+    e20 = ev(pg, ENG)
+    check("20 days after the price check: the ★ is still on the engine options", e20["n"] > 0 and e20["star"] and not e20["past"], e20)
+    pg.clock.fast_forward(1 * 86400000); ev(pg, "render()")
+    e21 = ev(pg, ENG)
+    check("21 days after: no ★ on the engine options, each says its prices are older than 20 days", e21["n"] > 0 and not e21["star"] and e21["past"], e21)
     ctx.close(); b.close()
 print("ok:", len(oks), "failed:", len(fails), "page errors:", len(errors))
 for f in fails: print("  FAIL", f)

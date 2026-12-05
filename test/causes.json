@@ -1152,6 +1152,14 @@
     "test/e2e12_on14.py :: hard gates answered"
    ],
    "no_plant": "a test-side gap, not a PT bug: the gate's red on flows 1.2 and check the Pick tests 2 (full220a) was the catch; hard-gate blocking itself is planted in e2e220_tools.py"
+  },
+  "119": {
+   "cause": "A test depended on today's date: the kit options follow the 20-day price clock, so flows 1.6 (e2e16) went red on 30 Nov, 20 days after the last price check, with no code change, and blocked every pull request's quick gate",
+   "checks": [
+    "test/e2e16.py :: the page clock runs 2 days after the kit price check",
+    "test/e2e16.py :: 21 days after: no ★ on the engine options"
+   ],
+   "no_plant": "the clock check itself is the plant: without the pinned clock the first check reads the real age (red from day 21 on); found by the quick gate on PR #35, 6 Dec 2026"
   }
  }
 }
