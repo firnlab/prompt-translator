@@ -7,6 +7,8 @@ Versions before 1.8 were published from the private archive repository (see RELE
 
 ## 2.2.0 — 2026-11-10
 
+Release notes: 2.2.0 (one update with everything, owner GO): My prompts where you type; vendor spending limits in Knowledge; new rules for the tools you build; hard gates before a tool other people use is released; a pick per outside app before the build; small changes to live tools; the last mile; missed runs and drift; learning moments; kit prices; Reinstall with data; comments stripped (~228 KB). Fixes: Pick Mode buttons, Chinese Ctrl+K, code note on the goal card, wording. Causes 116-118. Full gate full220b GREEN 60/60 (FULL on 5014edb, built file sha256 0a86137dbf0ffbc7). Cabinet moved to 2.3.0 (D-2026-11-10-05).
+
 ### Added
 
 - My prompts where I type: a Prompts button under every field that talks to Claude; the list opens on Most used with your ★ on top, categories, Copy, and Choose puts the prompt at your cursor (blanks asked first); add, edit, ★ and delete into a Deleted bin only you empty; Library › Prompts and Settings › General › Prompts
